@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Grand+Hotel&display=swap");
+@import "tailwindcss";
+
+#logo {
+  font-family: "Grand Hotel", cursive;
+}
+
+#FrndsStories::-webkit-scrollbar{
+  display: none;
+}
+
+#Post-Container::-webkit-scrollbar{
+  display: none;
+}
